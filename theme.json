@@ -1,0 +1,16 @@
+{
+  "key": "official_default",
+  "display_name": "預設淺色",
+  "base": "light",
+  "bg_opacity": 0.88,
+  "bg_image_url": "",
+  "banner": {
+    "enabled": false,
+    "type": "info",
+    "title": "",
+    "message": "",
+    "link_text": "",
+    "link_url": "",
+    "closable": true
+  }
+}
